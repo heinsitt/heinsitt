@@ -5,8 +5,6 @@
      loop       eight phase colours: plan, code, build, test, release, deploy,
                 operate, monitor (spectrum used for rules and hairlines)
      chips      #0E141C (uniform) + brand-coloured logo
-     langs      card rebuilt daily by .github/workflows/languages.yml from
-                assets/gen_langs.py; Python drawn dark green #166534 / #15803D
      sections   rule → numbered eyebrow → prose
      banner     DevOps infinity loop: eight arrow segments flowing round a
                 lemniscate, travelling pulse, blueprint grid, phase legend
@@ -115,16 +113,6 @@ to make systems easier to deploy, operate, and observe.
 | **[Hein.Oxide Branding](https://heinsitt.github.io/Hein.Oxide-Project/)** | HTML · CSS · JavaScript | Personal branding landing page for a YouTube channel. |
 
 ## 04 · Activity
-
-<sub>Languages used across the repositories, rebuilt from the GitHub API by a scheduled workflow.</sub>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="assets/langs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg">
-    <img src="assets/langs-dark.svg" alt="Languages used across the repositories: primary language of each repository and the share of code by volume" width="100%">
-  </picture>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=heinsitt&hide_border=true&background=0B1016&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=8CA0B3&dates=6C7A88&currStreakNum=F1F5F9&sideNums=F1F5F9&stroke=1E2A36" alt="Hein Sitt's GitHub contribution streak: current streak, longest streak, and total contributions">
